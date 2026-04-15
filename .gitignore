@@ -1,0 +1,5 @@
+backend/node_modules/
+backend/uploads/
+backend/trail.db
+*.deb
+.claude/
